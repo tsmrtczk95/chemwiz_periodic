@@ -1,0 +1,5 @@
+{
+  "name": "ChemWhiz: Periodic Table Challenge",
+  "description": "An educational game to test your chemistry knowledge on the Periodic Table. Features multiple game modes including trivia, element identification, and balancing chemical equations.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChemWhiz: Periodic Table Challenge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                DEFAULT: '#f97316', // orange-500
+                hover: '#fb923c',   // orange-400
+                focus: '#ea580c',   // orange-600
+              },
+              secondary: {
+                DEFAULT: '#8b5cf6', // violet-500
+              },
+              accent: {
+                DEFAULT: '#facc15', // yellow-400
+              },
+              'bg-light': '#f8fafc', // slate-50
+              'bg-dark': '#0f172a',  // slate-900
+              'surface-light': '#ffffff',
+              'surface-dark': '#1e293b', // slate-800
+              'text-light': '#020617', // slate-950
+              'text-dark': '#e2e8f0',   // slate-200
+              'text-muted-light': '#475569', // slate-600
+              'text-muted-dark': '#94a3b8',   // slate-400
+              
+              // Periodic Table Element Colors (unchanged for scientific accuracy)
+              'alkali-metal': '#f9a825',
+              'alkaline-earth-metal': '#fdd835',
+              'lanthanide': '#ffee58',
+              'actinide': '#fff59d',
+              'transition-metal': '#ef5350',
+              'post-transition-metal': '#81c784',
+              'metalloid': '#4db6ac',
+              'reactive-nonmetal': '#29b6f6',
+              'noble-gas': '#7e57c2',
+              'unknown': '#bdbdbd',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-in-out',
+              'pulse-correct': 'pulseCorrect 0.7s ease-in-out',
+              'shake-wrong': 'shakeWrong 0.5s ease-in-out',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: 0, transform: 'translateY(10px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+              pulseCorrect: {
+                '0%, 100%': { transform: 'scale(1)' },
+                '50%': { transform: 'scale(1.05)' },
+              },
+              shakeWrong: {
+                '0%, 100%': { transform: 'translateX(0)' },
+                '10%, 30%, 50%, 70%, 90%': { transform: 'translateX(-5px)' },
+                '20%, 40%, 60%, 80%': { transform: 'translateX(5px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-bg-light dark:bg-bg-dark text-text-light dark:text-text-dark transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
